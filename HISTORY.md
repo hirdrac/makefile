@@ -1,5 +1,13 @@
 # Version release history
 
+## 2.7 - minor release (2026/4/7)
+CHANGES:
+* Added SOURCE_DIR_TEST setting.
+* STANDARD now supports 'c2y' and 'gnu2y'.
+
+FIXES:
+* Including a library by label now correctly uses its dependencies for building.
+
 ## 2.6 - minor release (2024/2/16)
 CHANGES:
 * Specifying a path in a BIN<X>/LIB<X> target name now overrides OUTPUT_DIR/OUTPUT_BIN_DIR/OUTPUT_LIB_DIR config values.
