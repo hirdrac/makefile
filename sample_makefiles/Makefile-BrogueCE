@@ -9,11 +9,10 @@ BIN1 = bin/brogue
 BIN1.SOURCE_DIR = src/platform
 BIN1.SRC = main.c platformdependent.c null-platform.c\
   sdl2-platform.c tiles.c\
-  curses-platform.c term.c\
-  web-platform.c
+  curses-platform.c term.c
 BIN1.OBJS = LIB_brogue
-BIN1.DEFINE = $(DEFINE) DATADIR=. BROGUE_SDL BROGUE_CURSES BROGUE_WEB
-BIN1.PACKAGES = sdl2 SDL2_image ncurses
+BIN1.DEFINE = $(DEFINE) DATADIR=. BROGUE_SDL BROGUE_CURSES
+BIN1.PACKAGES = sdl2 SDL2_image ncurses libcjson
 
 
 extra_version := $(shell tools/git-extra-version)
