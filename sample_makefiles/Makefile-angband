@@ -26,14 +26,13 @@ LIB_angband.SRC =\
   save.c save-charoutput.c savefile.c score.c score-util.c\
   sound-core.c source.c store.c target.c trap.c\
   ui-birth.c ui-command.c ui-context.c ui-curse.c ui-death.c ui-display.c\
-  ui-effect.c ui-entry-combiner.c ui-entry-renderers.c ui-entry.c\
+  ui-effect.c ui-entry.c ui-entry-combiner.c ui-entry-renderers.c\
   ui-equip-cmp.c ui-event.c ui-game.c ui-help.c ui-history.c ui-init.c\
   ui-input.c ui-keymap.c ui-knowledge.c ui-map.c ui-menu.c ui-mon-list.c\
-  ui-mon-lore.c ui-obj-list.c ui-object.c ui-options.c ui-output.c\
-  ui-player-properties.c ui-player.c ui-prefs.c ui-score.c ui-signals.c\
-  ui-spell.c ui-spoil.c ui-store.c ui-target.c ui-term.c ui-visuals.c\
-  ui-wizard.c\
-  wiz-debug.c wiz-spoil.c wiz-stats.c\
+  ui-mon-lore.c ui-object.c ui-obj-list.c ui-options.c ui-output.c\
+  ui-player.c ui-player-properties.c ui-prefs.c ui-score.c ui-signals.c\
+  ui-spell.c ui-spoil.c ui-store.c ui-target.c ui-term.c ui-wizard.c\
+  visuals.c wiz-debug.c wiz-spoil.c wiz-stats.c\
   z-bitflag.c z-color.c z-dice.c z-expression.c z-file.c z-form.c z-quark.c\
   z-queue.c z-rand.c z-textblock.c z-type.c z-util.c z-virt.c
 
